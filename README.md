@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [gchq/CyberChef](https://github.com/gchq/CyberChef). Original LICENSE and credits retained.
+
 # CyberChef
 
 [![](https://github.com/gchq/CyberChef/workflows/Master%20Build,%20Test%20&%20Deploy/badge.svg)](https://github.com/gchq/CyberChef/actions?query=workflow%3A%22Master+Build%2C+Test+%26+Deploy%22)
